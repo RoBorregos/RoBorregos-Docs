@@ -1,0 +1,27 @@
+[project]
+site_name = "RoBorregos Docs"
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+
+[project.theme]
+variant = "classic"
+logo = "assets/logo.png"
+favicon = "assets/favicon.png"
+features = ["content.code.annotate"]
+
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+
+[project.markdown_extensions.attr_list]
+
+[project.validation]
+absolute_links_relative_to_docs = true
