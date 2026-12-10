@@ -1,7 +1,7 @@
 # RoBorregos-Docs
 RoBorregos Official Documentation
 
-Welcome to the RoBorregos Official documentation. This documentation is based on mkdocs, using the material theme. 
+Welcome to the RoBorregos Official documentation. This documentation is built with [Zensical](https://zensical.org). 
 
 ### Development team
 
@@ -15,7 +15,7 @@ Welcome to the RoBorregos Official documentation. This documentation is based on
 To add a new page, locate the docs directory.
 ```bash
 ROBORREGOS-DOCS
-│   mkdocs.yml
+│   zensical.toml
 │   requirements.txt
 │
 └───docs
@@ -48,12 +48,12 @@ pip install -r requirements.txt
 
 3. Run the server
 ```bash
-mkdocs serve
+zensical serve
 ```
 
 4. If you encounter issues with the command not being found try the following
 ```bash
-python -m mkdocs serve
+python -m zensical serve
 ```
 
 5. Open the browser and go to http://localhost:8000
@@ -67,8 +67,5 @@ pytest
 ```
 
 ## Deploy
-Pls do not deploy without permission from the repo mantainer.
-```bash	
-mkdocs gh-deploy
-```
+Deployment runs automatically through GitHub Actions (`.github/workflows/docs.yml`) on every push to `main`.
 
